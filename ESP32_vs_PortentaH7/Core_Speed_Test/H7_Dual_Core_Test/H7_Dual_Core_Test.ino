@@ -5,7 +5,7 @@
   Created by Eric N. (ThatProject)
 */
 /////////////////////////////////////////////////////////////////
-
+Ok, we need to make these changes.
 #include "Arduino.h"
 #include "RPC.h"
 #include <Arduino_GFX_Library.h>
